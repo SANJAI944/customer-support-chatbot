@@ -1,5 +1,9 @@
 # Customer support chatbot
 
+[**Open live demo**](https://sanjai944.github.io/demos/chat/)
+
+Ask questions in the browser using the same 17 FAQ rules as the notebook.
+
 A small Python chatbot that answers common questions for a fictional online shop. It covers 17 topics, including order tracking, returns, payments and warranties.
 
 [**Run the demo in Google Colab**](https://colab.research.google.com/github/SANJAI944/customer-support-chatbot/blob/main/chatbot_project.ipynb) · [View the notebook](chatbot_project.ipynb)
